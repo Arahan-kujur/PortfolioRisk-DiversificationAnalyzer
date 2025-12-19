@@ -1,0 +1,29 @@
+# Portfolio Risk & Diversification Analyzer Configuration
+# Copy this file to config.yaml and customize with your portfolio
+
+# Portfolio definition
+portfolio:
+  # Portfolio weights (must sum to 1.0, will be normalized automatically)
+  # Format: TICKER: weight (as decimal or percentage)
+  weights:
+    AAPL: 0.30    # 30% Apple Inc.
+    MSFT: 0.25    # 25% Microsoft Corporation
+    GOOGL: 0.20   # 20% Alphabet Inc.
+    AMZN: 0.15    # 15% Amazon.com Inc.
+    TSLA: 0.10    # 10% Tesla Inc.
+
+# Data configuration
+data:
+  # Directory containing price CSV files
+  # Each CSV should be named TICKER.csv (e.g., AAPL.csv)
+  prices_dir: "data/prices"
+
+# Analysis parameters
+parameters:
+  # Number of trading days per year (default: 252 for US markets)
+  trading_days_per_year: 252
+  
+  # Correlation threshold for identifying highly correlated pairs
+  # Pairs with |correlation| >= this value will be flagged
+  correlation_threshold: 0.7
+

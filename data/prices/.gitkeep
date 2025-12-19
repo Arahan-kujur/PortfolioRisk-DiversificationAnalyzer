@@ -1,0 +1,13 @@
+# Place your historical price CSV files here
+# Each file should be named TICKER.csv (e.g., AAPL.csv, MSFT.csv)
+# 
+# CSV format should include:
+# - A date column (auto-detected or named 'date'/'Date')
+# - A price column (auto-detected or named 'close'/'Close'/'price'/'Price')
+#
+# Example:
+# Date,Close
+# 2020-01-01,150.00
+# 2020-01-02,151.50
+# ...
+
